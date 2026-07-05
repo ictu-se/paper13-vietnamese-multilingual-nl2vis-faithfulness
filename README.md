@@ -51,6 +51,12 @@ Regenerate manuscript tables and figures:
 python3 scripts/generate_artifacts.py
 ```
 
+The released benchmark files are already present. If you have a separate ViNL2Vis-FaithBench-style source checkout and want to rebuild the benchmark JSONL files, run:
+
+```bash
+python3 scripts/build_benchmark.py --faithbench-dir /path/to/vinl2vis-faithbench --eval-size deep
+```
+
 ## Rerun Local Ollama Baselines
 
 Start Ollama locally, install the target models, then run:
