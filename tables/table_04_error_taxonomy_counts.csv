@@ -1,0 +1,27 @@
+model,error_type,count
+Gemma3 4B,chart_mismatch,138
+Gemma3 4B,false_plot_unanswerable,20
+Gemma3 4B,field_mismatch,201
+Gemma3 4B,over_refusal_answerable,6
+Qwen2.5-Coder 7B,chart_mismatch,317
+Qwen2.5-Coder 7B,field_mismatch,319
+Qwen2.5-Coder 7B,over_refusal_answerable,175
+Mistral 7B,chart_mismatch,131
+Mistral 7B,field_mismatch,415
+Mistral 7B,invalid_json,18
+Mistral 7B,over_refusal_answerable,10
+Llama3.2 3B,chart_mismatch,576
+Llama3.2 3B,field_mismatch,693
+Llama3.2 3B,invalid_json,6
+Llama3.2 3B,over_refusal_answerable,52
+DeepSeek-Coder 6.7B,chart_mismatch,694
+DeepSeek-Coder 6.7B,field_mismatch,726
+DeepSeek-Coder 6.7B,invalid_json,2
+DeepSeek-Coder 6.7B,over_refusal_answerable,676
+Phi3 Mini,chart_mismatch,738
+Phi3 Mini,field_mismatch,682
+Phi3 Mini,invalid_json,174
+Phi3 Mini,over_refusal_answerable,437
+Qwen2.5 3B,chart_mismatch,785
+Qwen2.5 3B,field_mismatch,803
+Qwen2.5 3B,over_refusal_answerable,696

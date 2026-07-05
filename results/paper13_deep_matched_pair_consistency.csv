@@ -1,0 +1,8 @@
+model,matched_pairs,core_consistency
+deepseek-coder:6.7b,100,0.64
+gemma3:4b,100,0.63
+llama3.2:3b,100,0.86
+mistral:7b,100,0.59
+phi3:mini,100,0.55
+qwen2.5-coder:7b,100,0.54
+qwen2.5:3b,100,0.81

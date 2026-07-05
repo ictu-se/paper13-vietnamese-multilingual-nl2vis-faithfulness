@@ -1,0 +1,55 @@
+{
+  "benchmark": {
+    "eval_cases": 920,
+    "model_outputs": 6440,
+    "models": [
+      "gemma3:4b",
+      "qwen2.5-coder:7b",
+      "mistral:7b",
+      "llama3.2:3b",
+      "deepseek-coder:6.7b",
+      "phi3:mini",
+      "qwen2.5:3b"
+    ],
+    "stress_groups": [
+      "vi_balanced",
+      "matched_bilingual",
+      "vi_no_diacritics",
+      "code_switch",
+      "schema_stress",
+      "heldout"
+    ]
+  },
+  "main_findings": [
+    "Gemma3 4B is the strongest overall baseline with 0.727 core-intent match, 0.972 answerability accuracy, and perfect JSON validity.",
+    "Mistral 7B has high chart and aggregation matching (0.777, 0.799) but lower field grounding, producing 0.527 core-intent match.",
+    "Qwen2.5-Coder 7B is more balanced for intent grounding than the small general Qwen model (0.597 vs 0.122), but still over-refuses 0.190 of answerable cases.",
+    "Llama3.2 3B separates answerability from grounding: answerability is 0.937, but core-intent match is only 0.112.",
+    "DeepSeek-Coder 6.7B and Qwen2.5 3B are dominated by over-refusal (0.735 and 0.756), despite mostly valid JSON.",
+    "Gemma3 4B is robust on code-switching (1.000) but drops on no-diacritics (0.610); Qwen2.5-Coder drops more sharply on no-diacritics (0.140).",
+    "Underspecified and multi-turn queries are handled best by Qwen2.5-Coder and Gemma; Mistral is strong on underspecified (0.946) but weaker on multi-turn (0.216).",
+    "Matched-pair consistency should be interpreted together with accuracy: weak models can be consistent by refusing or repeating the same wrong decision."
+  ],
+  "matched_pair_consistency": {
+    "Gemma3 4B": 0.63,
+    "Qwen2.5-Coder 7B": 0.54,
+    "Mistral 7B": 0.59,
+    "Llama3.2 3B": 0.86,
+    "DeepSeek-Coder 6.7B": 0.64,
+    "Phi3 Mini": 0.55,
+    "Qwen2.5 3B": 0.81
+  },
+  "recommended_tables": [
+    "tables/table_01_model_summary_percent.csv",
+    "tables/table_02_language_core_intent_percent.csv",
+    "tables/table_03_query_type_core_intent_percent.csv",
+    "tables/table_04_error_taxonomy_counts.csv",
+    "tables/table_05_matched_pair_consistency_percent.csv"
+  ],
+  "recommended_figures": [
+    "figures/fig_01_core_intent_by_model.png",
+    "figures/fig_02_answerability_vs_grounding.png",
+    "figures/fig_03_language_core_intent_heatmap.png",
+    "figures/fig_04_error_taxonomy_stacked.png"
+  ]
+}

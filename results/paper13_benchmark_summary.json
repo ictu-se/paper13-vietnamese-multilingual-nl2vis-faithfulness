@@ -1,0 +1,119 @@
+{
+  "full": {
+    "total_cases": 3720,
+    "by_group": {
+      "vi_balanced": 1000,
+      "matched_bilingual": 1000,
+      "vi_no_diacritics": 300,
+      "code_switch": 260,
+      "schema_stress": 300,
+      "heldout": 860
+    },
+    "by_language": {
+      "vi": 2660,
+      "en": 500,
+      "vi_no_diacritics": 300,
+      "vi_en_mixed": 260
+    },
+    "by_query_type": {
+      "explicit": 1960,
+      "ambiguous": 700,
+      "underspecified": 260,
+      "multi_turn": 400,
+      "unanswerable": 400
+    },
+    "by_answerability": {
+      "answerable": 3320,
+      "unanswerable": 400
+    },
+    "by_chart_family": {
+      "line": 1654,
+      "bar": 1114,
+      "none": 400,
+      "heatmap": 18,
+      "scatter": 18,
+      "area": 108,
+      "point": 108,
+      "boxplot": 120,
+      "histogram": 180
+    }
+  },
+  "eval": {
+    "total_cases": 920,
+    "by_group": {
+      "vi_balanced": 250,
+      "matched_bilingual": 200,
+      "vi_no_diacritics": 100,
+      "code_switch": 100,
+      "schema_stress": 150,
+      "heldout": 120
+    },
+    "by_language": {
+      "vi": 620,
+      "en": 100,
+      "vi_no_diacritics": 100,
+      "vi_en_mixed": 100
+    },
+    "by_query_type": {
+      "ambiguous": 224,
+      "explicit": 474,
+      "multi_turn": 74,
+      "unanswerable": 74,
+      "underspecified": 74
+    },
+    "by_answerability": {
+      "answerable": 846,
+      "unanswerable": 74
+    },
+    "by_chart_family": {
+      "line": 454,
+      "bar": 228,
+      "none": 74,
+      "heatmap": 12,
+      "scatter": 12,
+      "area": 30,
+      "point": 30,
+      "boxplot": 30,
+      "histogram": 50
+    }
+  },
+  "smoke": {
+    "total_cases": 91,
+    "by_group": {
+      "vi_balanced": 25,
+      "matched_bilingual": 16,
+      "vi_no_diacritics": 10,
+      "code_switch": 10,
+      "schema_stress": 15,
+      "heldout": 15
+    },
+    "by_language": {
+      "vi": 63,
+      "en": 8,
+      "vi_no_diacritics": 10,
+      "vi_en_mixed": 10
+    },
+    "by_query_type": {
+      "ambiguous": 23,
+      "explicit": 44,
+      "multi_turn": 8,
+      "unanswerable": 8,
+      "underspecified": 8
+    },
+    "by_answerability": {
+      "answerable": 83,
+      "unanswerable": 8
+    },
+    "by_chart_family": {
+      "line": 47,
+      "bar": 22,
+      "none": 8,
+      "heatmap": 2,
+      "scatter": 2,
+      "area": 2,
+      "point": 2,
+      "boxplot": 2,
+      "histogram": 4
+    }
+  }
+}

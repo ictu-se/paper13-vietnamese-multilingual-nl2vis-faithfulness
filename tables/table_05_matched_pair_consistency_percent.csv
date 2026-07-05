@@ -1,0 +1,8 @@
+model,matched_pairs,core_consistency
+Gemma3 4B,100,63.0
+Qwen2.5-Coder 7B,100,54.0
+Mistral 7B,100,59.0
+Llama3.2 3B,100,86.0
+DeepSeek-Coder 6.7B,100,64.0
+Phi3 Mini,100,55.0
+Qwen2.5 3B,100,81.0

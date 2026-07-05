@@ -1,0 +1,8 @@
+model,en,vi,vi_en_mixed,vi_no_diacritics
+Gemma3 4B,76.0,69.7,100.0,61.0
+Qwen2.5-Coder 7B,54.0,66.8,67.0,14.0
+Mistral 7B,52.0,51.1,88.0,28.0
+Llama3.2 3B,18.0,13.7,0.0,0.0
+DeepSeek-Coder 6.7B,39.0,20.2,23.0,1.0
+Phi3 Mini,36.0,16.9,0.0,10.0
+Qwen2.5 3B,21.0,13.9,0.0,5.0
