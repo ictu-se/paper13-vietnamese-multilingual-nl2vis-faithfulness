@@ -49,7 +49,10 @@ Regenerate manuscript tables and figures:
 
 ```bash
 python3 scripts/generate_artifacts.py
+python3 scripts/run_additional_experiments.py
 ```
+
+The second command regenerates bootstrap confidence intervals, paired tests, stress-gap diagnostics, and deterministic field-repair upper-bound tables and figures.
 
 The released benchmark files are already present. If you have a separate ViNL2Vis-FaithBench-style source checkout and want to rebuild the benchmark JSONL files, run:
 

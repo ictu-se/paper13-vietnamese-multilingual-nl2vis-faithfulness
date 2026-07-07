@@ -1,0 +1,8 @@
+model,current_core,field_repair_upper,field_gain,answerability_repair_upper,answerability_gain,combined_upper,combined_gain
+Gemma3 4B,72.7,77.1,4.3,72.7,0.0,77.1,4.3
+Qwen2.5-Coder 7B,59.7,62.1,2.4,59.7,0.0,62.1,2.4
+Mistral 7B,52.7,54.3,1.6,52.7,0.0,54.3,1.6
+Llama3.2 3B,11.2,11.3,0.1,11.2,0.0,11.3,0.1
+DeepSeek-Coder 6.7B,20.4,20.5,0.1,20.4,0.0,20.5,0.1
+Phi3 Mini,16.4,17.5,1.1,16.4,0.0,17.5,1.1
+Qwen2.5 3B,12.2,12.2,0.0,12.2,0.0,12.2,0.0
