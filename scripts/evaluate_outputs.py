@@ -168,9 +168,9 @@ def matched_pair_consistency(scored: list[dict[str, Any]]) -> list[dict[str, Any
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--benchmark", type=Path, default=REPO_DIR / "data/paper13_benchmark_eval.jsonl")
-    parser.add_argument("--outputs", type=Path, default=REPO_DIR / "results/paper13_deep_outputs.jsonl")
-    parser.add_argument("--prefix", default="paper13")
+    parser.add_argument("--benchmark", type=Path, default=REPO_DIR / "data/nl2vis_benchmark_eval.jsonl")
+    parser.add_argument("--outputs", type=Path, default=REPO_DIR / "results/nl2vis_deep_outputs.jsonl")
+    parser.add_argument("--prefix", default="nl2vis")
     args = parser.parse_args()
 
     gold = {row["case_uid"]: row for row in load_jsonl(args.benchmark)}

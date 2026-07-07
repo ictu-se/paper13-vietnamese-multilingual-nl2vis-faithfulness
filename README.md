@@ -40,9 +40,9 @@ Regenerate deterministic scores from the released raw outputs:
 
 ```bash
 python3 scripts/evaluate_outputs.py \
-  --benchmark data/paper13_benchmark_eval.jsonl \
-  --outputs results/paper13_deep_outputs.jsonl \
-  --prefix paper13_deep
+  --benchmark data/nl2vis_benchmark_eval.jsonl \
+  --outputs results/nl2vis_deep_outputs.jsonl \
+  --prefix nl2vis_deep
 ```
 
 Regenerate manuscript tables and figures:
@@ -63,8 +63,8 @@ Start Ollama locally, install the target models, then run:
 
 ```bash
 python3 scripts/run_ollama.py \
-  --benchmark data/paper13_benchmark_eval.jsonl \
-  --output results/paper13_deep_outputs_rerun.jsonl \
+  --benchmark data/nl2vis_benchmark_eval.jsonl \
+  --output results/nl2vis_deep_outputs_rerun.jsonl \
   --models gemma3:4b,qwen2.5-coder:7b,mistral:7b,llama3.2:3b,deepseek-coder:6.7b,phi3:mini,qwen2.5:3b
 ```
 

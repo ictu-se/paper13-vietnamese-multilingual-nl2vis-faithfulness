@@ -221,14 +221,14 @@ def main() -> None:
 
     data_dir = REPO_DIR / "data"
     results_dir = REPO_DIR / "results"
-    write_jsonl(data_dir / "paper13_benchmark_full.jsonl", full_rows)
-    write_jsonl(data_dir / "paper13_benchmark_eval.jsonl", eval_rows)
-    write_jsonl(data_dir / "paper13_benchmark_smoke.jsonl", smoke_rows)
-    (results_dir / "paper13_benchmark_summary.json").write_text(
+    write_jsonl(data_dir / "nl2vis_benchmark_full.jsonl", full_rows)
+    write_jsonl(data_dir / "nl2vis_benchmark_eval.jsonl", eval_rows)
+    write_jsonl(data_dir / "nl2vis_benchmark_smoke.jsonl", smoke_rows)
+    (results_dir / "nl2vis_benchmark_summary.json").write_text(
         json.dumps({"full": summarize(full_rows), "eval": summarize(eval_rows), "smoke": summarize(smoke_rows)}, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
-    write_summary_csv(results_dir / "paper13_benchmark_eval_breakdown.csv", eval_rows)
+    write_summary_csv(results_dir / "nl2vis_benchmark_eval_breakdown.csv", eval_rows)
 
     print(json.dumps({"full_cases": len(full_rows), "eval_cases": len(eval_rows), "smoke_cases": len(smoke_rows)}, indent=2))
 

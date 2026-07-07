@@ -214,7 +214,7 @@ def write_notes(summary: pd.DataFrame, by_lang: pd.DataFrame, by_query: pd.DataF
     (NOTES_DIR / "deep_experiment_insights.json").write_text(json.dumps(note, indent=2), encoding="utf-8")
 
     lines = [
-        "# Deep Experiment Insights - Paper 13",
+        "# Deep Experiment Insights - Vietnamese Multilingual NL2Vis Faithfulness",
         "",
         "## Final run",
         "",
@@ -240,11 +240,11 @@ def write_notes(summary: pd.DataFrame, by_lang: pd.DataFrame, by_query: pd.DataF
 
 def main() -> None:
     ensure_dirs()
-    summary = pd.read_csv(RESULTS_DIR / "paper13_deep_model_summary.csv")
-    by_lang = pd.read_csv(RESULTS_DIR / "paper13_deep_by_language.csv")
-    by_query = pd.read_csv(RESULTS_DIR / "paper13_deep_by_query_type.csv")
-    errors = pd.read_csv(RESULTS_DIR / "paper13_deep_error_taxonomy.csv")
-    pairs = pd.read_csv(RESULTS_DIR / "paper13_deep_matched_pair_consistency.csv")
+    summary = pd.read_csv(RESULTS_DIR / "nl2vis_deep_model_summary.csv")
+    by_lang = pd.read_csv(RESULTS_DIR / "nl2vis_deep_by_language.csv")
+    by_query = pd.read_csv(RESULTS_DIR / "nl2vis_deep_by_query_type.csv")
+    errors = pd.read_csv(RESULTS_DIR / "nl2vis_deep_error_taxonomy.csv")
+    pairs = pd.read_csv(RESULTS_DIR / "nl2vis_deep_matched_pair_consistency.csv")
     write_tables(summary, by_lang, by_query, errors, pairs)
     make_figures(summary, by_lang, errors)
     write_notes(summary, by_lang, by_query, pairs)

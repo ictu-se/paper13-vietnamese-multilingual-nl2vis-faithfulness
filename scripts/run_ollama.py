@@ -104,8 +104,8 @@ def call_ollama(model: str, prompt: str, timeout: int, ollama_url: str) -> tuple
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--benchmark", type=Path, default=REPO_DIR / "data/paper13_benchmark_eval.jsonl")
-    parser.add_argument("--output", type=Path, default=REPO_DIR / "results/paper13_deep_outputs.jsonl")
+    parser.add_argument("--benchmark", type=Path, default=REPO_DIR / "data/nl2vis_benchmark_eval.jsonl")
+    parser.add_argument("--output", type=Path, default=REPO_DIR / "results/nl2vis_deep_outputs.jsonl")
     parser.add_argument("--models", default=",".join(DEFAULT_MODELS))
     parser.add_argument("--max-cases", type=int, default=None)
     parser.add_argument("--case-group", default=None)
